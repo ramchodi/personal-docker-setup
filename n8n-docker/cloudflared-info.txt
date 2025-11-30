@@ -1,0 +1,4 @@
+cloudflared tunnel create n8n-tunnel
+Tunnel credentials written to /home/ramakrishna/.cloudflared/39c5fdc4-d955-4799-8b2e-c5dc8d0b6165.json. cloudflared chose this file based on where your origin certificate was found. Keep this file secret. To revoke these credentials, delete the tunnel.
+
+Created tunnel n8n-tunnel with id 39c5fdc4-d955-4799-8b2e-c5dc8d0b6165
