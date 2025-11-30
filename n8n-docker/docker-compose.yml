@@ -19,6 +19,8 @@ services:
     volumes:
       - traefik_data:/letsencrypt
       - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks:
+      - shared-network
 
   n8n:
     image: docker.n8n.io/n8nio/n8n
@@ -53,8 +55,14 @@ services:
     volumes:
       - n8n_data:/home/node/.n8n
       - ./local-files:/files
+    networks:
+      - shared-network
 
 volumes:
   n8n_data:
   traefik_data:
+
+networks:
+  shared-network:
+    external: true
 
